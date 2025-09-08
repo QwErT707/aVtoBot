@@ -10,10 +10,9 @@ import com.example.microservice.customer_tut.request.SignupRequest;
 import com.example.microservice.customer_tut.response.JwtResponse;
 import com.example.microservice.customer_tut.response.MessageResponse;
 import com.example.microservice.customer_tut.security.jwt.JwtUtils;
-import com.example.microservice.customer_tut.security.services.UserDetailsImpl;
+import com.example.microservice.customer_tut.services.UserDetailsImpl;
 import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.boot.autoconfigure.pulsar.PulsarProperties;
 import org.springframework.http.ResponseEntity;
 import org.springframework.security.authentication.AuthenticationManager;
 import org.springframework.security.authentication.UsernamePasswordAuthenticationToken;
@@ -94,6 +93,11 @@ public class AuthController {
                         Role adminRole=roleRepository.findByName(ERole.ROLE_ADMIN)
                                 .orElseThrow(()->new RuntimeException("Error: Role is not found "));
                         roles.add(adminRole);
+                        break;
+                        case "moderator":
+                        Role moderRole=roleRepository.findByName(ERole.ROLE_MODERATOR)
+                                .orElseThrow(()->new RuntimeException("Error: Role is not found "));
+                        roles.add(moderRole);
                         break;
                     default:
                         Role userRole=roleRepository.findByName(ERole.ROLE_USER)

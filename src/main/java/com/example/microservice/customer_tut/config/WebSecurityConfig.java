@@ -1,8 +1,8 @@
-package com.example.microservice.customer_tut.security;
+package com.example.microservice.customer_tut.config;
 
 import com.example.microservice.customer_tut.security.jwt.AuthEntryPointJwt;
 import com.example.microservice.customer_tut.security.jwt.AuthTokenFilter;
-import com.example.microservice.customer_tut.security.services.UserDetailsServiceImpl;
+import com.example.microservice.customer_tut.services.UserDetailsServiceImpl;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;

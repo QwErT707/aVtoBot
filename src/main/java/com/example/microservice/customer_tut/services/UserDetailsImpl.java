@@ -1,9 +1,8 @@
-package com.example.microservice.customer_tut.security.services;
+package com.example.microservice.customer_tut.services;
 
 import com.example.microservice.customer_tut.model.User;
 import com.fasterxml.jackson.annotation.JsonIgnore;
 import lombok.AllArgsConstructor;
-import lombok.EqualsAndHashCode;
 import lombok.Getter;
 import lombok.Setter;
 import org.springframework.security.core.GrantedAuthority;

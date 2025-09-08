@@ -1,6 +1,6 @@
 package com.example.microservice.customer_tut.security.jwt;
 
-import com.example.microservice.customer_tut.security.services.UserDetailsServiceImpl;
+import com.example.microservice.customer_tut.services.UserDetailsServiceImpl;
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.http.HttpServletRequest;
